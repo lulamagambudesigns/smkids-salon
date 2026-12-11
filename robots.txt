@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lulamagambudesigns.github.io/sm-kids-salon/sitemap.xml
